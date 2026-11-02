@@ -9,8 +9,8 @@ os cabos você pluga um a um, como faz na aula.
 **[⬇ Baixar a última versão](../../releases/latest)** · Windows 64 bits · não
 pede administrador · funciona sem internet
 
-**Novo na 1.22.0:** o osciloscópio é o **Instrutherm OD-265** do
-laboratório, em foto, e a tela dele funciona: CH1 amarelo, CH2 magenta, a
+**Novo na 1.22:** o osciloscópio é o **Instrutherm OD-265** do
+laboratório, em foto e com o painel inteiro, e a tela dele funciona: CH1 amarelo, CH2 magenta, a
 escala de cada canal e a medida **«Phas»** de 0 a 360°, como no aparelho. As
 pontas mordem os **parafusos do bloco laranja** do transformador — garra no
 110V e jacaré no 0 ao lado para a AT; garra no 12V e jacaré no 0 ao lado para
@@ -18,7 +18,9 @@ a BT —, e o guia do Exp 7 diz o que cada leitura quer dizer: ≈ 0° nos grupo
 Yy0 e Dd0, ≈ 30° no Yd1 e no Dy1, e 180° a mais quando uma ponta está
 invertida. Os dois jacarés são o mesmo ponto, como diz o manual: prendê-los em
 dois pontos do mesmo circuito fecha um curto pelo osciloscópio, e a análise
-acusa antes de ligar. [O que mudou](../../releases/tag/v1.22.0).
+acusa antes de ligar. [O que mudou](../../releases/tag/v1.22.0); a
+[1.22.1](../../releases/tag/v1.22.1) completa o painel que a foto não
+alcança (Horizontal, Trigger, Ext).
 
 ![O OD-265 no banco Y-Δ do Experimento 7: a AT no CH1 em amarelo, a BT no CH2 em magenta, e a tela marcando Phas = 26,3° — o grupo Yd1, de 30°, menos a queda no ramo série](img/osciloscopio.png)
 
