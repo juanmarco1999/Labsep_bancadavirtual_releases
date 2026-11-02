@@ -9,24 +9,27 @@ os cabos você pluga um a um, como faz na aula.
 **[⬇ Baixar a última versão](../../releases/latest)** · Windows 64 bits · não
 pede administrador · funciona sem internet
 
-**Novo na 1.21.0:** o teste de polaridade pelo golpe indutivo se faz com a
-mão. O terminal que a apostila manda deixar em aberto é uma **ponta de
-toque**: segure o clique nela para fechar o circuito e solte para abrir. O
-ponteiro do voltímetro analógico sobe e volta ao fechar, desce e volta ao
-abrir — com o núcleo saturando e guardando remanência, como o de verdade —, e o
-painel diz que marcação esse movimento dá. O ohmímetro agora separa a AT
-(≈ 66 Ω) da BT (≈ 0,8 Ω); o painel mostra a **fração de carga** na
-regulação; e ligar o ensaio de curto com o varivolt fora do zero, ou a
-regulação com o reostato fora do máximo, dá aviso. O guia ganhou o caminho
-inteiro do transformador, na ordem — qual lado é qual, a polaridade pelos dois
-métodos, cada ensaio com o seu lado, a fração de carga, as ligações e os
-cuidados, cada um com a conta que o justifica.
-[O que mudou](../../releases/tag/v1.21.0). Na 1.20.2, o reostato passou a se
-chamar ELETELE **N12S**, como diz a placa —
-[o que mudou na 1.20.2](../../releases/tag/v1.20.2). Desde a 1.20.0, os aparelhos dos
-Experimentos 5 e 6 são os da bancada, com as fotos tiradas lá — o wattímetro
-digital WD-960, o transformador TELTRAN, o reostato ELETELE e o voltímetro
-analógico ENGRO MOD. 70 — [o que mudou na 1.20.0](../../releases/tag/v1.20.0).
+**Novo na 1.22.0:** o osciloscópio é o **Instrutherm OD-265** do
+laboratório, em foto, e a tela dele funciona: CH1 amarelo, CH2 magenta, a
+escala de cada canal e a medida **«Phas»** de 0 a 360°, como no aparelho. As
+pontas mordem os **parafusos do bloco laranja** do transformador — garra no
+110V e jacaré no 0 ao lado para a AT; garra no 12V e jacaré no 0 ao lado para
+a BT —, e o guia do Exp 7 diz o que cada leitura quer dizer: ≈ 0° nos grupos
+Yy0 e Dd0, ≈ 30° no Yd1 e no Dy1, e 180° a mais quando uma ponta está
+invertida. Os dois jacarés são o mesmo ponto, como diz o manual: prendê-los em
+dois pontos do mesmo circuito fecha um curto pelo osciloscópio, e a análise
+acusa antes de ligar. [O que mudou](../../releases/tag/v1.22.0).
+
+![O OD-265 no banco Y-Δ do Experimento 7: a AT no CH1 em amarelo, a BT no CH2 em magenta, e a tela marcando Phas = 26,3° — o grupo Yd1, de 30°, menos a queda no ramo série](img/osciloscopio.png)
+
+Na 1.21.0, o teste de polaridade pelo golpe indutivo passou a se fazer com a
+mão, com o ponteiro do voltímetro analógico subindo e voltando, e o guia
+ganhou o caminho inteiro do transformador —
+[o que mudou na 1.21.0](../../releases/tag/v1.21.0). Desde a 1.20.0, os
+aparelhos dos Experimentos 5 e 6 são os da bancada, com as fotos tiradas lá —
+o wattímetro digital WD-960, o transformador TELTRAN, o reostato ELETELE N12S e
+o voltímetro analógico ENGRO MOD. 70 —
+[o que mudou na 1.20.0](../../releases/tag/v1.20.0).
 
 ---
 
@@ -142,7 +145,7 @@ com nota; o *treino de diagnóstico* esconde um defeito na montagem e pede que
 você o encontre medindo — sem olhar o painel, como na bancada.
 
 **E ainda:** animação da tensão e da corrente circulando, diagrama fasorial,
-osciloscópio, o ensaio que identifica as fases — tire uma lâmpada com a
+o osciloscópio OD-265 da bancada, o ensaio que identifica as fases — tire uma lâmpada com a
 bancada ligada e ele diz, pelas leituras, entre quais fases ela estava (na
 bancada real, só com autorização do professor) —, uma bandeja para as
 lâmpadas que saem do bocal, a lâmpada que se põe rosqueando — o contato só
@@ -183,7 +186,7 @@ Vá em **[Releases](../../releases/latest)** e pegue um dos dois:
 | `SimuladorLABSEP-X.Y.Z-portatil.zip` | roda sem instalar — descompacte e abra o `.exe` |
 
 A instalação é na pasta do usuário: **não pede administrador** e não mexe no
-sistema. São cerca de 95 MB em disco. Instalar por cima de uma versão anterior
+sistema. São cerca de 96 MB em disco. Instalar por cima de uma versão anterior
 preserva ajustes, montagens salvas e calibração.
 
 O programa **não precisa de internet** para nada do que faz — a única coisa que
