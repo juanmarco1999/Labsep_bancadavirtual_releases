@@ -10,13 +10,15 @@ os cabos você pluga um a um, como faz na aula. Cobre os **Experimentos 1 a 9**.
 pede administrador · funciona sem internet ·
 [página do simulador](https://simuladorlabsep.juanmarcosilva.com)
 
-**Novo na 1.28.1:** o multímetro é o **Minipa ET-1505** da bancada, com o
-visor que obedece à chave — autoteste ao ligar, HOLD, luz de fundo —, e o
-wattímetro digital **WD-960** mostra a potência e o **fator de potência**.
-Na 1.28: a apostila abre ao lado da bancada, o **passo a passo** monta cada
-figura na sua frente, a montagem se salva sozinha (arquivos `.labsep`) e o
-laudo de erros diz onde está o defeito e como consertar.
-[O que mudou](../../releases/tag/v1.28.1).
+**Novo na 1.30:** a aba **Experimentos** — cada uma das 51 figuras dos
+roteiros vira um exercício: a bancada recebe os aparelhos da figura, sem cabo,
+você monta como está na apostila (a figura aparece ao lado) e o programa
+confere a ligação e diz o que falta. Também: botão direito no vazio da mesa
+para **pôr um aparelho** da prateleira, a janela **cabendo num notebook de
+1366 px**, barras de rolagem visíveis, menu **Ajuda** com todos os atalhos
+(F1), painel lateral em abas, prova em duas colunas e o multímetro ET-1505
+desenhado em vetor, nítido em qualquer zoom.
+[O que mudou](../../releases/tag/v1.30.0).
 
 ## Em resumo
 
@@ -26,8 +28,8 @@ laudo de erros diz onde está o defeito e como consertar.
 | **O que cobre** | os **Experimentos 1 a 9** (Blocos 1 a 4): cargas monofásicas, estrela, delta, transformador, autotransformador, banco trifásico, linha de transmissão e componentes simétricas |
 | **Fidelidade** | **51 montagens** que reproduzem as figuras das apostilas borne a borne, com a cor do desenho; as **70 tabelas** dos roteiros; os instrumentos com as faixas, a resolução e a exatidão dos manuais |
 | **De onde vêm os números** | da análise nodal do circuito montado, em fasores, com a carga dos instrumentos e o modelo térmico das lâmpadas — nada é tabelado |
-| **Para aprender** | laudo de erros com o conserto, passo a passo, apostila ao lado, **70 exercícios** de bancada com progresso por habilidade, prova prática sorteada com nota |
-| **Como foi conferido** | **3.664 testes automáticos**; dois verificadores independentes refazem as contas dos Exp 1 a 7 (**1.579 conferências**) e dos Exp 8 e 9 (**359**), sem falha; as leituras foram comparadas com medições feitas na bancada real |
+| **Para aprender** | as **51 figuras como exercício** (montar do zero e conferir), laudo de erros com o conserto, passo a passo, apostila ao lado, prova prática sorteada com nota |
+| **Como foi conferido** | **3.156 testes automáticos**; dois verificadores independentes refazem as contas dos Exp 1 a 7 (**1.579 conferências**) e dos Exp 8 e 9 (**359**), sem falha; as leituras foram comparadas com medições feitas na bancada real |
 | **Onde roda** | Windows 64 bits, sem administrador e sem internet |
 
 ---
@@ -45,8 +47,13 @@ laudo de erros diz onde está o defeito e como consertar.
    por cabo.
 5. Tire um cabo ou troque um borne de lugar e use **Ferramentas → Analisar
    montagem** (Ctrl+D): o laudo diz o que está errado, onde e como consertar.
-6. Na aba **Tabelas**, confira uma tabela do roteiro célula a célula; na aba
+6. Na aba **Experimentos**, escolha uma figura e aperte «Começar na bancada»:
+   a mesa recebe os aparelhos, sem cabo; monte e aperte «Conferir».
+7. Na aba **Tabelas**, confira uma tabela do roteiro célula a célula; na aba
    **Prova**, sorteie uma prova prática e veja a correção com nota.
+
+**F1** mostra todos os atalhos e gestos da mesa. Um aparelho que não está na
+mesa vem pelo botão direito no vazio dela → «Pôr na mesa».
 
 Os valores saem da análise do circuito montado, com a carga dos instrumentos e
 o modelo térmico das lâmpadas — não de tabelas prontas. Onde a apostila não dá
@@ -134,20 +141,23 @@ por quê — são **63 achados** catalogados, em ordem de conserto.
 
 ![O laudo: o que você montou, o que falta para ficar como a figura e o defeito em cartão](img/analise.png)
 
-**Treinar para a prova.** A aba *Modos* traz **70 exercícios de bancada** dos
-Experimentos 3 e 4 — medições, identificação das fases, montagens,
-wattímetros, fator de potência, diagnóstico, tabelas e um simulado. Metade
-deles começa com a bancada limpa e desligada: você monta a carga, instala o
-medidor, regula a fonte e liga; nos outros a montagem é a pergunta. A correção olha o que cada aparelho mede pela ligação,
-não pelo número do visor, e nada da resposta aparece antes da tentativa. O
-progresso mostra cada habilidade como não iniciada, em treino, consistente ou
-dominada, e qual é o próximo treino.
+**Montar cada figura do roteiro, do zero.** A aba *Experimentos* lista as
+**51 figuras** dos Experimentos 1 a 9. Escolhida uma, o cartão mostra a figura
+recortada da apostila e o que vai para a mesa; «Começar na bancada» limpa a
+mesa, desliga a bancada e põe ali os aparelhos da figura, sem cabo, com as
+lâmpadas fora dos bocais. Você monta como o desenho manda e aperta
+«Conferir»: a comparação é pela **ligação** — que borne está no mesmo nó de
+qual —, não pela posição dos aparelhos, e o resultado diz o que falta e o que
+sobra com o nome que se lê na mesa. O progresso marca cada figura feita, e as
+que foram feitas com o passo a passo ficam anotadas.
 
-![A aba Modos: o exercício, o objetivo sorteado e o progresso por habilidade](img/modos.png)
+![A aba Experimentos: a lista das figuras e o cartão com a figura da apostila](img/experimentos.png)
 
 **Treinar do jeito difícil.** A aba *Prova* sorteia uma prova prática e corrige
-com nota; o *treino de diagnóstico* esconde um defeito na montagem e pede que
-você o encontre medindo.
+com nota, questão a questão, dizendo qual borne ficou ligado errado; o tipo
+*Teoria* traz dez questões de estrela e delta, de conta ou de escolha, com a
+resolução depois de corrigir; o *treino de diagnóstico* esconde um defeito na
+montagem e pede que você o encontre medindo.
 
 ![A aba Prova](img/prova.png)
 
@@ -186,7 +196,7 @@ Vá em **[Releases](../../releases/latest)** e pegue um dos dois:
 
 A instalação é na pasta do usuário: **não pede administrador** e não mexe no
 sistema. Instalar por cima de uma versão anterior preserva ajustes, montagens
-salvas, calibração e o progresso dos treinos. Montagens `.juan` de versões
+salvas, calibração e o progresso das figuras. Montagens `.juan` de versões
 anteriores continuam abrindo.
 
 O programa **não precisa de internet** para nada do que faz — a única coisa que
@@ -197,7 +207,7 @@ usa rede é a procura por versão nova, e ela pode ser desligada.
 O simulador pergunta aqui, sozinho, no máximo uma vez por dia, e mostra o que
 mudou antes de baixar qualquer coisa. Você decide: baixar, deixar para depois,
 pular aquela versão ou desligar o aviso de vez. Também dá para perguntar na
-hora, em **Arquivo → Procurar atualizações…**
+hora, em **Ajuda → Procurar atualizações…**
 
 Antes de instalar o que baixou, ele **confere o SHA-256** do arquivo contra o
 `SHA256.txt` publicado na versão. O que não bate é apagado e nada é executado.
