@@ -8,9 +8,14 @@ instrumentos são calculadas a partir do circuito que foi efetivamente montado.
 
 ![Figura 2 do Experimento 4 (carga em delta desequilibrada) montada e energizada](img/bancada.png)
 
-[Baixar o instalador](../../releases/latest) · Windows 64 bits · não exige
-administrador · funciona sem internet ·
-[página do projeto](https://simuladorlabsep.juanmarcosilva.com)
+<p align="center">
+  <a href="https://github.com/juanmarco1999/Labsep_bancadavirtual_releases/releases/latest/download/SimuladorLABSEP_setup.exe">
+    <img src="img/baixar.svg" alt="Baixar o Simulador LABSEP para Windows" width="500">
+  </a>
+  <br>
+  <sub>Também disponível em <a href="../../releases/latest">versão portátil</a>, sem instalação ·
+  <a href="https://simuladorlabsep.juanmarcosilva.com">página do projeto</a></sub>
+</p>
 
 ## Visão geral
 
@@ -217,3 +222,12 @@ Elétrica da Universidade de Brasília, para uso acadêmico.
 
 Este repositório distribui o programa: instalador, versão portátil e resumos
 SHA-256 de cada versão. O código-fonte é mantido em repositório privado.
+
+<p align="center">
+  <a href="https://github.com/juanmarco1999/Labsep_bancadavirtual_releases/releases/latest/download/SimuladorLABSEP_setup.exe">
+    <img src="img/baixar.svg" alt="Baixar o Simulador LABSEP para Windows" width="500">
+  </a>
+  <br>
+  <sub>Também disponível em <a href="../../releases/latest">versão portátil</a>, sem instalação ·
+  <a href="https://simuladorlabsep.juanmarcosilva.com">página do projeto</a></sub>
+</p>

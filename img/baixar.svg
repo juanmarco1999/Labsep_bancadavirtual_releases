@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="96" viewBox="0 0 500 96" role="img" aria-label="Baixar o Simulador LABSEP para Windows">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14c8e6"/>
+      <stop offset="1" stop-color="#0a8fb0"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="496" height="88" rx="16" fill="#06566b"/>
+  <rect x="2" y="0" width="496" height="88" rx="16" fill="url(#fundo)"/>
+  <rect x="3" y="1" width="494" height="86" rx="15" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/>
+  <g fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 22 V54"/>
+    <path d="M42 41 L56 55 L70 41"/>
+    <path d="M38 64 H74"/>
+  </g>
+  <text x="96" y="44" fill="#ffffff" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="700">Baixar o Simulador LABSEP</text>
+  <text x="97" y="70" fill="#e6fbff" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16">Windows 64 bits · instalador · sem administrador</text>
+</svg>
