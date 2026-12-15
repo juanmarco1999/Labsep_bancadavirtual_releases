@@ -10,10 +10,25 @@ os cabos você pluga um a um, como faz na aula. Cobre os **Experimentos 1 a 9**.
 pede administrador · funciona sem internet ·
 [página do simulador](https://simuladorlabsep.juanmarcosilva.com)
 
-**Novo na 1.28:** a apostila abre ao lado da bancada, o **passo a passo**
-monta cada figura na sua frente, a montagem se salva sozinha (arquivos
-`.labsep`) e o laudo de erros diz onde está o defeito e como consertar.
-[O que mudou](../../releases/tag/v1.28.0).
+**Novo na 1.28.1:** o multímetro é o **Minipa ET-1505** da bancada, com o
+visor que obedece à chave — autoteste ao ligar, HOLD, luz de fundo —, e o
+wattímetro digital **WD-960** mostra a potência e o **fator de potência**.
+Na 1.28: a apostila abre ao lado da bancada, o **passo a passo** monta cada
+figura na sua frente, a montagem se salva sozinha (arquivos `.labsep`) e o
+laudo de erros diz onde está o defeito e como consertar.
+[O que mudou](../../releases/tag/v1.28.1).
+
+## Em resumo
+
+| | |
+|---|---|
+| **O que é** | um laboratório virtual da disciplina ENE0073: a bancada do Labsep com os aparelhos reais (fotos), montada cabo a cabo |
+| **O que cobre** | os **Experimentos 1 a 9** (Blocos 1 a 4): cargas monofásicas, estrela, delta, transformador, autotransformador, banco trifásico, linha de transmissão e componentes simétricas |
+| **Fidelidade** | **51 montagens** que reproduzem as figuras das apostilas borne a borne, com a cor do desenho; as **70 tabelas** dos roteiros; os instrumentos com as faixas, a resolução e a exatidão dos manuais |
+| **De onde vêm os números** | da análise nodal do circuito montado, em fasores, com a carga dos instrumentos e o modelo térmico das lâmpadas — nada é tabelado |
+| **Para aprender** | laudo de erros com o conserto, passo a passo, apostila ao lado, **70 exercícios** de bancada com progresso por habilidade, prova prática sorteada com nota |
+| **Como foi conferido** | **3.664 testes automáticos**; dois verificadores independentes refazem as contas dos Exp 1 a 7 (**1.579 conferências**) e dos Exp 8 e 9 (**359**), sem falha; as leituras foram comparadas com medições feitas na bancada real |
+| **Onde roda** | Windows 64 bits, sem administrador e sem internet |
 
 ---
 
@@ -79,9 +94,14 @@ passa por cima de visor, mostrador, bocal ou de outro aparelho.
 
 ![A Figura 5 do Experimento 5 — regulação —, com o wattímetro digital WD-960, o transformador TELTRAN e o reostato ELETELE da bancada](img/transformadores.png)
 
-**Medir.** Os multímetros são ET-1110B com as faixas do manual: a leitura sai
-com a resolução da faixa, mostra `OL` quando estoura e tem a incerteza
-declarada. Os wattímetros ENGRO MOD.71 têm o ponteiro, o comutador e o
+**Medir.** Os multímetros são o **Minipa ET-1505** da bancada, com as faixas
+da proposta técnica do fabricante: a leitura sai com a resolução da faixa
+(6000 contagens), mostra `OL` quando estoura e tem a incerteza declarada; o
+visor é desenhado segmento a segmento, acende todos eles por um instante ao
+sair do OFF, congela com HOLD e acende a luz de fundo quando se segura o
+botão. O borne VΩmA tem o fusível de 500 mA do aparelho. O wattímetro digital
+**Instrutherm WD-960** mostra a potência ativa no visor grande e, no pequeno,
+o fator de potência, a tensão ou a corrente. Os wattímetros ENGRO MOD.71 têm o ponteiro, o comutador e o
 multiplicador — inclusive o ponteiro parado no batente quando a potência é
 negativa. A chave manda no que o visor mostra: em V⎓ numa bancada CA ele marca
 zero, e em CC a ponta trocada lê negativo. O voltímetro analógico ENGRO
