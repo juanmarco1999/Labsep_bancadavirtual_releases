@@ -10,7 +10,7 @@ instrumentos são calculadas a partir do circuito que foi efetivamente montado.
 
 <p align="center">
   <a href="https://github.com/juanmarco1999/Labsep_bancadavirtual_releases/releases/latest/download/SimuladorLABSEP_setup.exe">
-    <img src="img/baixar.svg" alt="Baixar o Simulador LABSEP para Windows" width="580">
+    <img src="img/botao-download.svg" alt="Baixar o Simulador LABSEP para Windows" width="580">
   </a>
   <br>
   <sub>Também disponível em <a href="../../releases/latest">versão portátil</a>, sem instalação ·
@@ -225,7 +225,7 @@ SHA-256 de cada versão. O código-fonte é mantido em repositório privado.
 
 <p align="center">
   <a href="https://github.com/juanmarco1999/Labsep_bancadavirtual_releases/releases/latest/download/SimuladorLABSEP_setup.exe">
-    <img src="img/baixar.svg" alt="Baixar o Simulador LABSEP para Windows" width="580">
+    <img src="img/botao-download.svg" alt="Baixar o Simulador LABSEP para Windows" width="580">
   </a>
   <br>
   <sub>Também disponível em <a href="../../releases/latest">versão portátil</a>, sem instalação ·
