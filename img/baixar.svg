@@ -1,18 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="96" viewBox="0 0 500 96" role="img" aria-label="Baixar o Simulador LABSEP para Windows">
-  <defs>
-    <linearGradient id="fundo" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#14c8e6"/>
-      <stop offset="1" stop-color="#0a8fb0"/>
-    </linearGradient>
-  </defs>
-  <rect x="2" y="4" width="496" height="88" rx="16" fill="#06566b"/>
-  <rect x="2" y="0" width="496" height="88" rx="16" fill="url(#fundo)"/>
-  <rect x="3" y="1" width="494" height="86" rx="15" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/>
-  <g fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M56 22 V54"/>
-    <path d="M42 41 L56 55 L70 41"/>
-    <path d="M38 64 H74"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="104" viewBox="0 0 580 104" role="img" aria-label="Baixar o Simulador LABSEP para Windows">
+  <rect x="1" y="5" width="578" height="98" rx="18" fill="#00e5ff" fill-opacity="0.18"/>
+  <rect x="1" y="1" width="578" height="98" rx="18" fill="#0c1424" stroke="#00e5ff" stroke-width="2"/>
+  <g transform="translate(14 12)"><rect x="4.40" y="4.40" width="71.20" height="71.20" rx="17.60" fill="#070c18" stroke="#1b2942" stroke-width="1.00"/><path d="M15.19 30.97 A26.40 26.40 0 0 1 64.81 30.97" fill="none" stroke="#00e5ff" stroke-width="2.40"/><line x1="15.69" y1="31.15" x2="20.15" y2="32.78" stroke="#dbe6f7" stroke-width="1.36"/><line x1="18.55" y1="25.53" x2="20.74" y2="27.01" stroke="#5f7396" stroke-width="0.80"/><line x1="22.69" y1="20.77" x2="24.45" y2="22.74" stroke="#5f7396" stroke-width="0.80"/><line x1="27.85" y1="17.16" x2="29.09" y2="19.49" stroke="#5f7396" stroke-width="0.80"/><line x1="33.74" y1="14.90" x2="34.38" y2="17.46" stroke="#5f7396" stroke-width="0.80"/><line x1="40.00" y1="14.13" x2="40.00" y2="18.88" stroke="#dbe6f7" stroke-width="1.36"/><line x1="46.26" y1="14.90" x2="45.62" y2="17.46" stroke="#5f7396" stroke-width="0.80"/><line x1="52.15" y1="17.16" x2="50.91" y2="19.49" stroke="#5f7396" stroke-width="0.80"/><line x1="57.31" y1="20.77" x2="55.55" y2="22.74" stroke="#5f7396" stroke-width="0.80"/><line x1="61.45" y1="25.53" x2="59.26" y2="27.01" stroke="#5f7396" stroke-width="0.80"/><line x1="64.31" y1="31.15" x2="59.85" y2="32.78" stroke="#dbe6f7" stroke-width="1.36"/><line x1="40.00" y1="51.09" x2="45.49" y2="29.06" stroke="#b6ff3c" stroke-width="1.92" stroke-linecap="round"/><circle cx="40.00" cy="51.09" r="2.80" fill="#b6ff3c"/><circle cx="30.80" cy="63.60" r="3.60" fill="#101826" stroke="#1b2942" stroke-width="0.64"/><circle cx="49.20" cy="63.60" r="3.60" fill="#ff2e93" stroke="#1b2942" stroke-width="0.64"/></g>
+  <text x="110" y="48" fill="#00e5ff" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="700">Baixar o Simulador LABSEP</text>
+  <text x="111" y="74" fill="#dbe6f7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16">Windows 64 bits · instalador · sem administrador</text>
+  <circle cx="530" cy="50.0" r="26" fill="#00e5ff"/>
+  <g fill="none" stroke="#070c18" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M530 37.0 V56.0"/>
+    <path d="M521 48.0 L530 57.0 L539 48.0"/>
+    <path d="M519 63.0 H541"/>
   </g>
-  <text x="96" y="44" fill="#ffffff" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="700">Baixar o Simulador LABSEP</text>
-  <text x="97" y="70" fill="#e6fbff" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16">Windows 64 bits · instalador · sem administrador</text>
 </svg>
